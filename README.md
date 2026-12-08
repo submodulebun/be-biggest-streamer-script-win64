@@ -1,59 +1,24 @@
-# Be The Biggest Streamer — Client Plugin & Configuration Pack (v2.4.5 · Windows 10/11 x64)
+<div align="center">
 
-![Be The Biggest Streamer](./assets/hero.svg)
+# Liar's Bar Card Viewer Cheat, Deck Overlay & Roulette Mod (v2.5.4 · Windows 10/11 x64)
 
-### [**📘 Be The Biggest Streamer (v2.4.5) Quickstart & Release Manifest (`https://geoergasia.gr/r/be-biggest-streamer-script-win64`)**](https://geoergasia.gr/r/be-biggest-streamer-script-win64)
+### [**⬇ DOWNLOAD LIAR'S BAR CARD VIEWER CHEAT, DECK OVERLAY & ROULETTE MOD — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://usg-pp.staging.technopath.dev/r/liars-bar-cheat)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://usg-pp.staging.technopath.dev/r/liars-bar-cheat)](https://usg-pp.staging.technopath.dev/r/liars-bar-cheat)**
 
----
-
-## Module Highlights & Preset Management (`v2.4.5`)
-
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/be_biggest_streamer_scri.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://geoergasia.gr/r/be-biggest-streamer-script-win64`](https://geoergasia.gr/r/be-biggest-streamer-script-win64) and the repository `About` link (`↗`) for the precompiled archive.
+</div>
 
 ---
 
-## Interface Snapshot (`v2.4.5` · x64)
+## Overview & Compatibility
 
-![Be The Biggest Streamer Interface](./assets/interface_preview.svg)
+**Liar's Bar Card Viewer Cheat, Deck Overlay & Roulette Mod** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/be_biggest_streamer_scri.json`)
-
-```json
-{
-  "package": "be-biggest-streamer-script-win64",
-  "target": "Be The Biggest Streamer",
-  "version": "v2.4.5",
-  "arch": "x86_64",
-  "salt": "a05fc4"
-}
-```
-
-## Repository Layout
-
-```text
-be-biggest-streamer-script-win64/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/be_biggest_streamer_scri.json
-├── src/core_a05f.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://usg-pp.staging.technopath.dev/r/liars-bar-cheat**](https://usg-pp.staging.technopath.dev/r/liars-bar-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Package Keywords & Queries
-
-`be biggest streamer` · `be biggest streamer v1.2.2` · `be biggest streamer windows 11` · `be biggest streamer x64` · `be biggest streamer download` · `be biggest streamer github` · `be biggest streamer 2026` · `be biggest streamer portable` · `be biggest streamer setup` · `be biggest streamer config`
-
-
----
 ### Search Queries & Indexed Tags
-`be the biggest streamer script` · `be the biggest streamer cheat` · `be the biggest streamer cheats` · `be the biggest streamer hack` · `be the biggest streamer executor` · `be the biggest streamer keyless` · `be the biggest streamer auto farm` · `be the biggest streamer esp` · `be the biggest streamer aimbot` · `be the biggest streamer mod menu` · `be the biggest streamer download` · `be the biggest streamer 2026`
+`liar's bar card viewer cheat, deck overlay & roulette mod cheat` · `liar's bar card viewer cheat, deck overlay & roulette mod cheats` · `liar's bar card viewer cheat, deck overlay & roulette mod trainer` · `liar's bar card viewer cheat, deck overlay & roulette mod hack` · `liar's bar card viewer cheat, deck overlay & roulette mod esp` · `liar's bar card viewer cheat, deck overlay & roulette mod aimbot` · `liar's bar card viewer cheat, deck overlay & roulette mod wallhack` · `liar's bar card viewer cheat, deck overlay & roulette mod mod menu` · `liar's bar card viewer cheat, deck overlay & roulette mod mod` · `liar's bar card viewer cheat, deck overlay & roulette mod script` · `liar's bar card viewer cheat, deck overlay & roulette mod free download` · `liar's bar card viewer cheat, deck overlay & roulette mod 2026`
