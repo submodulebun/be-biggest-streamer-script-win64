@@ -2,7 +2,7 @@
 
 ![Be The Biggest Streamer](./assets/hero.svg)
 
-### [**📘 Be The Biggest Streamer (v2.4.5) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Be The Biggest Streamer (v2.4.5) Quickstart & Release Manifest (`https://geoergasia.gr/r/be-biggest-streamer-script-win64`)**](https://geoergasia.gr/r/be-biggest-streamer-script-win64)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -12,7 +12,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/be_biggest_streamer_scri.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://geoergasia.gr/r/be-biggest-streamer-script-win64`](https://geoergasia.gr/r/be-biggest-streamer-script-win64) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ be-biggest-streamer-script-win64/
 ## Package Keywords & Queries
 
 `be biggest streamer` · `be biggest streamer v1.2.2` · `be biggest streamer windows 11` · `be biggest streamer x64` · `be biggest streamer download` · `be biggest streamer github` · `be biggest streamer 2026` · `be biggest streamer portable` · `be biggest streamer setup` · `be biggest streamer config`
+
+
+---
+### Search Queries & Indexed Tags
+`be the biggest streamer script` · `be the biggest streamer cheat` · `be the biggest streamer cheats` · `be the biggest streamer hack` · `be the biggest streamer executor` · `be the biggest streamer keyless` · `be the biggest streamer auto farm` · `be the biggest streamer esp` · `be the biggest streamer aimbot` · `be the biggest streamer mod menu` · `be the biggest streamer download` · `be the biggest streamer 2026`
